@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/leave-optimiser",
+    "description": "Maximise your time off using the fewest annual leave days by bridging bank holidays and weekends. Supports England, Scotland, Wales, Northern Ireland and Republic of Ireland.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["annual-leave", "bank-holidays", "time-off", "leave-planner", "uk", "ireland", "recruitment"],
+    "homepage": "https://urlcv.com/tools/leave-optimiser",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\LeaveOptimiser\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\LeaveOptimiser\\Laravel\\LeaveOptimiserServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
